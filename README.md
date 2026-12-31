@@ -9,7 +9,7 @@ Yaovon helps export teams build and manage a website without writing code, impro
 | Your decision | Try it now | See it in Yaovon |
 |---|---|---|
 | What should my first English product page include? | [Work through a buyer question](#can-it-seal-my-cartons) | [AI website builder](https://www.yaovon.com/tour/en/ai-website-builder/?utm_source=github&utm_medium=referral&utm_campaign=exporters) |
-| Could a page setting hide a product from search? | [Run the offline HTML audit](https://github.com/shizijieadi-a11y/yaovon-seo-geo-toolkit) | [Product page SEO and AI search](https://www.yaovon.com/tour/en/website-seo-geo/?utm_source=github&utm_medium=referral&utm_campaign=exporters) |
+| Could a page setting hide a product from search? | [Check a saved page in your browser](https://shizijieadi-a11y.github.io/yaovon-seo-geo-toolkit/) · [Source](https://github.com/shizijieadi-a11y/yaovon-seo-geo-toolkit) | [Product page SEO and AI search](https://www.yaovon.com/tour/en/website-seo-geo/?utm_source=github&utm_medium=referral&utm_campaign=exporters) |
 | Which distributors deserve a call? | [Try three export marketing skills](https://github.com/shizijieadi-a11y/yaovon-export-marketing-skills) | [B2B lead generation](https://www.yaovon.com/tour/en/b2b-lead-generation/?utm_source=github&utm_medium=referral&utm_campaign=exporters) |
 
 ## Can it seal my cartons?
